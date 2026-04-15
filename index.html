@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Antigravity — Defying Motion, Space, and Digital Gravity</title>
+  <meta name="description" content="Premium cinematic landing page powered by GSAP and ScrollTrigger.">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div class="grain-overlay" aria-hidden="true"></div>
+  <div class="grid-overlay" aria-hidden="true"></div>
+  <div class="custom-cursor" aria-hidden="true"></div>
+  <div class="cursor-follower" aria-hidden="true"></div>
+  <div class="cursor-label" aria-hidden="true">DRAG</div>
+
+  <div id="loader">
+    <div class="loader-glow"></div>
+    <h1 class="loader-logo split-chars">ANTIGRAVITY</h1>
+    <p class="loader-counter"><span class="loader-count">0</span>%</p>
+    <div class="loader-progress"><div class="loader-progress-bar"></div></div>
+  </div>
+
+  <header class="site-nav">
+    <p class="nav-logo">ANTIGRAVITY</p>
+    <div class="nav-links">
+      <a href="#story">Story</a>
+      <a href="#h-gallery">Gallery</a>
+      <a href="#services">Services</a>
+      <a href="#footer">Contact</a>
+    </div>
+    <p class="side-label">Digital Gravity Lab</p>
+  </header>
+
+  <main id="app">
+    <section id="hero" class="panel">
+      <svg class="hero-curves" viewBox="0 0 1200 700" aria-hidden="true">
+        <path id="curve-1" d="M0 160 C 280 70, 660 320, 1200 120"></path>
+        <path id="curve-2" d="M0 520 C 260 600, 740 380, 1200 560"></path>
+      </svg>
+      <svg class="hero-orbit-path-svg" viewBox="0 0 1200 700" aria-hidden="true">
+        <path id="hero-orbit-path" d="M120 510 C 250 100, 980 80, 1080 480"></path>
+      </svg>
+      <div class="hero-orb"></div>
+
+      <div class="container hero-content">
+        <h1 class="hero-title split-chars">ANTIGRAVITY</h1>
+        <p class="hero-subtitle split-lines">Defying Motion, Space, and Digital Gravity.</p>
+        <p class="hero-copy">A futuristic editorial experience where interactions feel weightless, fluid, and cinematic.</p>
+        <button class="magnetic-btn hero-btn">Begin The Drift</button>
+      </div>
+    </section>
+
+    <section id="story" class="section section-story">
+      <div class="container">
+        <p class="section-index">01 / Story</p>
+        <p class="story-text split-lines">
+          We create impossible digital experiences that move beyond the limits of gravity.
+          Every frame holds tension. Every transition breathes. Every scroll writes a cinematic narrative.
+        </p>
+      </div>
+    </section>
+
+    <section id="image-grid" class="section">
+      <div class="container">
+        <p class="section-index">02 / Visual Atlas</p>
+        <div class="image-grid">
+          <article class="grid-item" data-speed="0.20">
+            <div class="grid-media mask-reveal">
+              <img src="https://images.pexels.com/photos/147411/italy-mountains-dawn-daybreak-147411.jpeg?auto=compress&cs=tinysrgb&w=1260&h=1600&dpr=2" alt="Mountain horizon">
+            </div>
+            <p>Horizon Peaks</p>
+          </article>
+          <article class="grid-item" data-speed="0.12">
+            <div class="grid-media mask-reveal">
+              <img src="https://images.pexels.com/photos/1103970/pexels-photo-1103970.jpeg?auto=compress&cs=tinysrgb&w=1260&h=1600&dpr=2" alt="Modern futuristic architecture">
+            </div>
+            <p>Monolith Axis</p>
+          </article>
+          <article class="grid-item" data-speed="0.18">
+            <div class="grid-media mask-reveal">
+              <img src="https://images.pexels.com/photos/2150/sky-space-dark-galaxy.jpg?auto=compress&cs=tinysrgb&w=1260&h=1600&dpr=2" alt="Deep space">
+            </div>
+            <p>Orbital Silence</p>
+          </article>
+          <article class="grid-item" data-speed="0.10">
+            <div class="grid-media mask-reveal">
+              <img src="https://images.pexels.com/photos/1933316/pexels-photo-1933316.jpeg?auto=compress&cs=tinysrgb&w=1260&h=1600&dpr=2" alt="Neon city lights">
+            </div>
+            <p>Neon Altitude</p>
+          </article>
+          <article class="grid-item" data-speed="0.15">
+            <div class="grid-media mask-reveal">
+              <img src="https://images.pexels.com/photos/310452/pexels-photo-310452.jpeg?auto=compress&cs=tinysrgb&w=1260&h=1600&dpr=2" alt="Editorial portrait">
+            </div>
+            <p>Velocity Persona</p>
+          </article>
+          <article class="grid-item" data-speed="0.22">
+            <div class="grid-media mask-reveal">
+              <img src="https://images.pexels.com/photos/1184572/pexels-photo-1184572.jpeg?auto=compress&cs=tinysrgb&w=1260&h=1600&dpr=2" alt="Ocean cliff">
+            </div>
+            <p>Driftline Coast</p>
+          </article>
+        </div>
+        <div class="grid-preview">
+          <img class="grid-preview-img" src="https://images.pexels.com/photos/147411/italy-mountains-dawn-daybreak-147411.jpeg?auto=compress&cs=tinysrgb&w=600" alt="">
+        </div>
+      </div>
+    </section>
+
+    <section id="h-gallery" class="section">
+      <div class="horizontal-wrapper">
+        <article class="h-panel">
+          <img src="https://images.pexels.com/photos/355904/pexels-photo-355904.jpeg?auto=compress&cs=tinysrgb&w=1600&dpr=2" alt="Futuristic tunnel">
+          <div>
+            <p>03 / Horizontal Drift</p>
+            <h2 class="split-chars">GRAVITY ZERO</h2>
+          </div>
+        </article>
+        <article class="h-panel">
+          <img src="https://images.pexels.com/photos/1308624/pexels-photo-1308624.jpeg?auto=compress&cs=tinysrgb&w=1600&dpr=2" alt="Modern building">
+          <div>
+            <p>04 / Horizontal Drift</p>
+            <h2 class="split-chars">STRUCTURE VOID</h2>
+          </div>
+        </article>
+        <article class="h-panel">
+          <img src="https://images.pexels.com/photos/123335/pexels-photo-123335.jpeg?auto=compress&cs=tinysrgb&w=1600&dpr=2" alt="Luxury car">
+          <div>
+            <p>05 / Horizontal Drift</p>
+            <h2 class="split-chars">KINETIC ICON</h2>
+          </div>
+        </article>
+        <article class="h-panel">
+          <img src="https://images.pexels.com/photos/1939494/pexels-photo-1939494.jpeg?auto=compress&cs=tinysrgb&w=1600&dpr=2" alt="Night skyline">
+          <div>
+            <p>06 / Horizontal Drift</p>
+            <h2 class="split-chars">LUMEN CITY</h2>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="stacked" class="section">
+      <div class="container stacked-wrap">
+        <article class="stack-card">
+          <span>01</span>
+          <h3>Kinetic Energy</h3>
+          <p>Layered storytelling where each surface peels away to reveal a deeper frame.</p>
+        </article>
+        <article class="stack-card">
+          <span>02</span>
+          <h3>Spatial Rhythm</h3>
+          <p>Scale, blur, and z-index shifts shape a controlled sense of anti-gravity depth.</p>
+        </article>
+        <article class="stack-card">
+          <span>03</span>
+          <h3>Digital Pulse</h3>
+          <p>The final card locks in and anchors the narrative before the motion sections.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="marquee" class="section">
+      <div class="marquee-row marquee-row-a">
+        <div>ANTIGRAVITY • MOTION • ENERGY • IMMERSIVE • FUTURE •</div>
+        <div aria-hidden="true">ANTIGRAVITY • MOTION • ENERGY • IMMERSIVE • FUTURE •</div>
+      </div>
+      <div class="marquee-row marquee-row-b">
+        <div>SPACE • CINEMATIC • EDITORIAL • DIGITAL • WEIGHTLESS •</div>
+        <div aria-hidden="true">SPACE • CINEMATIC • EDITORIAL • DIGITAL • WEIGHTLESS •</div>
+      </div>
+    </section>
+
+    <section id="floating" class="section">
+      <div class="container floating-scene">
+        <h2 class="floating-title split-lines">Weightless Reality</h2>
+        <img class="float-object" data-depth="3" src="https://images.pexels.com/photos/110854/pexels-photo-110854.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Floating object">
+        <img class="float-object" data-depth="5" src="https://images.pexels.com/photos/2098427/pexels-photo-2098427.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Floating object">
+        <img class="float-object" data-depth="2" src="https://images.pexels.com/photos/2159/flight-sky-earth-space.jpg?auto=compress&cs=tinysrgb&w=900" alt="Floating object">
+      </div>
+    </section>
+
+    <section id="cinematic" class="section">
+      <div class="cinematic-media">
+        <video autoplay muted loop playsinline preload="metadata">
+          <source src="https://assets.mixkit.co/videos/preview/mixkit-space-background-with-stars-and-nebula-4217-large.mp4" type="video/mp4">
+        </video>
+        <div class="cinematic-overlay"></div>
+        <h2 class="cinematic-title split-lines">BEYOND DIMENSIONS</h2>
+      </div>
+    </section>
+
+    <section id="services" class="section">
+      <div class="container">
+        <p class="section-index">07 / Services</p>
+        <div class="services-list">
+          <article class="service-item" data-image="https://images.pexels.com/photos/3183150/pexels-photo-3183150.jpeg?auto=compress&cs=tinysrgb&w=900">
+            <span>01</span><h3>Digital Strategy</h3><em>Futureproof systems for premium brands.</em>
+          </article>
+          <article class="service-item" data-image="https://images.pexels.com/photos/196644/pexels-photo-196644.jpeg?auto=compress&cs=tinysrgb&w=900">
+            <span>02</span><h3>Motion Direction</h3><em>Story-first animation systems and interactions.</em>
+          </article>
+          <article class="service-item" data-image="https://images.pexels.com/photos/326503/pexels-photo-326503.jpeg?auto=compress&cs=tinysrgb&w=900">
+            <span>03</span><h3>Visual Identity</h3><em>Editorial visuals with immersive digital language.</em>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="quote" class="section">
+      <div class="container">
+        <p class="quote-text split-lines">
+          Motion is not decoration. Motion is architecture.
+          It gives meaning to the silence between frames.
+        </p>
+        <svg class="quote-line" viewBox="0 0 1000 8" aria-hidden="true">
+          <path d="M0 4 L1000 4"></path>
+        </svg>
+        <p class="quote-author">— ANTIGRAVITY STUDIO</p>
+      </div>
+    </section>
+
+    <footer id="footer" class="section">
+      <div class="container footer-inner">
+        <h2 class="footer-title split-lines">READY TO ESCAPE GRAVITY?</h2>
+        <button class="magnetic-btn footer-btn">Start A Project</button>
+        <div class="footer-meta">
+          <a href="#">X / Twitter</a>
+          <a href="#">Instagram</a>
+          <a href="#">LinkedIn</a>
+          <a href="mailto:hello@antigravity.studio">hello@antigravity.studio</a>
+          <div class="rotating-icon">✦</div>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
